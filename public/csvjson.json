@@ -1,0 +1,5298 @@
+[
+  {
+    "ID": 8,
+    "Timestamp start": "12/11/2015 08:12:28",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 08:13:06",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 8,
+    "Timestamp start": "12/11/2015 08:14:43",
+    "Timestamp end": "12/11/2015 08:15:03",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 08:17:18",
+    "Timestamp end": "12/11/2015 08:19:27",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 8,
+    "Timestamp start": "12/11/2015 08:15:14",
+    "Timestamp end": "12/11/2015 08:22:30",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 8,
+    "Timestamp start": "12/11/2015 08:24:06",
+    "Timestamp end": "12/11/2015 08:24:55",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 18,
+    "Timestamp start": "12/11/2015 08:25:12",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 08:19:50",
+    "Timestamp end": "12/11/2015 08:33:50",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 08:37:02",
+    "Timestamp end": "12/11/2015 08:37:20",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 21,
+    "Timestamp start": "12/11/2015 08:37:20",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 22,
+    "Timestamp start": "12/11/2015 08:38:04",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 18,
+    "Timestamp start": "12/11/2015 08:27:26",
+    "Timestamp end": "12/11/2015 08:38:13",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 23,
+    "Timestamp start": "12/11/2015 08:40:00",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 18,
+    "Timestamp start": "12/11/2015 08:38:25",
+    "Timestamp end": "12/11/2015 08:46:20",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 21,
+    "Timestamp start": "12/11/2015 08:39:34",
+    "Timestamp end": "12/11/2015 08:46:20",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 23,
+    "Timestamp start": "12/11/2015 08:44:11",
+    "Timestamp end": "12/11/2015 08:46:35",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 8,
+    "Timestamp start": "12/11/2015 08:25:26",
+    "Timestamp end": "12/11/2015 08:47:59",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 18,
+    "Timestamp start": "12/11/2015 08:47:56",
+    "Timestamp end": "12/11/2015 08:48:49",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 8,
+    "Timestamp start": "12/11/2015 08:49:27",
+    "Timestamp end": "12/11/2015 08:49:44",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 22,
+    "Timestamp start": "12/11/2015 08:42:15",
+    "Timestamp end": "12/11/2015 08:50:34",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 21,
+    "Timestamp start": "12/11/2015 08:46:31",
+    "Timestamp end": "12/11/2015 08:53:24",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 23,
+    "Timestamp start": "12/11/2015 08:46:56",
+    "Timestamp end": "12/11/2015 08:55:31",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 21,
+    "Timestamp start": "12/11/2015 08:55:00",
+    "Timestamp end": "12/11/2015 08:55:52",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 22,
+    "Timestamp start": "12/11/2015 08:50:57",
+    "Timestamp end": "12/11/2015 08:57:28",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 23,
+    "Timestamp start": "12/11/2015 08:58:43",
+    "Timestamp end": "12/11/2015 08:59:00",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 22,
+    "Timestamp start": "12/11/2015 09:00:40",
+    "Timestamp end": "12/11/2015 09:01:31",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 29,
+    "Timestamp start": "12/11/2015 09:02:13",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 8,
+    "Timestamp start": "12/11/2015 08:49:50",
+    "Timestamp end": "12/11/2015 09:02:50",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 08:38:20",
+    "Timestamp end": "12/11/2015 09:03:42",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 18,
+    "Timestamp start": "12/11/2015 08:49:13",
+    "Timestamp end": "12/11/2015 09:04:05",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(1) -"
+  },
+  {
+    "ID": 8,
+    "Timestamp start": "12/11/2015 09:04:53",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 18,
+    "Timestamp start": "12/11/2015 09:04:29",
+    "Timestamp end": "12/11/2015 09:04:59",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 23,
+    "Timestamp start": "12/11/2015 08:59:45",
+    "Timestamp end": "12/11/2015 09:05:00",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(4) -"
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 09:04:43",
+    "Timestamp end": "12/11/2015 09:05:22",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 29,
+    "Timestamp start": "12/11/2015 09:06:25",
+    "Timestamp end": "12/11/2015 09:06:53",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 18,
+    "Timestamp start": "12/11/2015 09:05:19",
+    "Timestamp end": "12/11/2015 09:07:47",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(2) -"
+  },
+  {
+    "ID": 23,
+    "Timestamp start": "12/11/2015 09:05:44",
+    "Timestamp end": "12/11/2015 09:07:47",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 22,
+    "Timestamp start": "12/11/2015 09:02:05",
+    "Timestamp end": "12/11/2015 09:08:12",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 18,
+    "Timestamp start": "12/11/2015 09:08:07",
+    "Timestamp end": "12/11/2015 09:08:45",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 23,
+    "Timestamp start": "12/11/2015 09:08:27",
+    "Timestamp end": "12/11/2015 09:10:40",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(2) -"
+  },
+  {
+    "ID": 22,
+    "Timestamp start": "12/11/2015 09:08:46",
+    "Timestamp end": "12/11/2015 09:10:40",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 23,
+    "Timestamp start": "12/11/2015 09:11:20",
+    "Timestamp end": "12/11/2015 09:12:05",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 29,
+    "Timestamp start": "12/11/2015 09:07:15",
+    "Timestamp end": "12/11/2015 09:12:07",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 18,
+    "Timestamp start": "12/11/2015 09:09:03",
+    "Timestamp end": "12/11/2015 09:14:11",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.MED(1) -"
+  },
+  {
+    "ID": 22,
+    "Timestamp start": "12/11/2015 09:11:20",
+    "Timestamp end": "12/11/2015 09:14:40",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(2) -"
+  },
+  {
+    "ID": 29,
+    "Timestamp start": "12/11/2015 09:15:19",
+    "Timestamp end": "12/11/2015 09:15:41",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 18,
+    "Timestamp start": "12/11/2015 09:15:42",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 22,
+    "Timestamp start": "12/11/2015 09:15:20",
+    "Timestamp end": "12/11/2015 09:15:53",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 23,
+    "Timestamp start": "12/11/2015 09:12:50",
+    "Timestamp end": "12/11/2015 09:18:06",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op1 : URO.MED(4) -"
+  },
+  {
+    "ID": 39,
+    "Timestamp start": "12/11/2015 09:18:11",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 43,
+    "Timestamp start": "12/11/2015 09:20:05",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 23,
+    "Timestamp start": "12/11/2015 09:21:08",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 39,
+    "Timestamp start": "12/11/2015 09:20:26",
+    "Timestamp end": "12/11/2015 09:22:45",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 22,
+    "Timestamp start": "12/11/2015 09:16:54",
+    "Timestamp end": "12/11/2015 09:24:24",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.MED(3) -"
+  },
+  {
+    "ID": 21,
+    "Timestamp start": "12/11/2015 08:56:22",
+    "Timestamp end": "12/11/2015 09:24:51",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 21,
+    "Timestamp start": "12/11/2015 09:26:34",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 43,
+    "Timestamp start": "12/11/2015 09:24:16",
+    "Timestamp end": "12/11/2015 09:27:21",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 22,
+    "Timestamp start": "12/11/2015 09:27:26",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 39,
+    "Timestamp start": "12/11/2015 09:22:57",
+    "Timestamp end": "12/11/2015 09:27:32",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 48,
+    "Timestamp start": "12/11/2015 09:28:16",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 39,
+    "Timestamp start": "12/11/2015 09:29:08",
+    "Timestamp end": "12/11/2015 09:29:53",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 43,
+    "Timestamp start": "12/11/2015 09:27:43",
+    "Timestamp end": "12/11/2015 09:33:27",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 48,
+    "Timestamp start": "12/11/2015 09:32:27",
+    "Timestamp end": "12/11/2015 09:34:16",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 09:06:24",
+    "Timestamp end": "12/11/2015 09:34:52",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.IDE(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(3) et URO.IDE(1) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 09:35:59",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 09:35:54",
+    "Timestamp end": "12/11/2015 09:36:11",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 43,
+    "Timestamp start": "12/11/2015 09:36:39",
+    "Timestamp end": "12/11/2015 09:36:55",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 48,
+    "Timestamp start": "12/11/2015 09:34:37",
+    "Timestamp end": "12/11/2015 09:38:15",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 29,
+    "Timestamp start": "12/11/2015 09:16:43",
+    "Timestamp end": "12/11/2015 09:41:21",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(1) -"
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 09:40:10",
+    "Timestamp end": "12/11/2015 09:41:47",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 48,
+    "Timestamp start": "12/11/2015 09:41:27",
+    "Timestamp end": "12/11/2015 09:41:59",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 09:42:58",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 29,
+    "Timestamp start": "12/11/2015 09:44:15",
+    "Timestamp end": "12/11/2015 09:44:39",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 59,
+    "Timestamp start": "12/11/2015 09:44:54",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 29,
+    "Timestamp start": "12/11/2015 09:44:50",
+    "Timestamp end": "12/11/2015 09:46:41",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 09:42:10",
+    "Timestamp end": "12/11/2015 09:47:38",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 09:45:12",
+    "Timestamp end": "12/11/2015 09:47:50",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 59,
+    "Timestamp start": "12/11/2015 09:47:09",
+    "Timestamp end": "12/11/2015 09:48:08",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 09:48:01",
+    "Timestamp end": "12/11/2015 09:50:44",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 29,
+    "Timestamp start": "12/11/2015 09:50:47",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 09:50:50",
+    "Timestamp end": "12/11/2015 09:51:33",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 09:52:20",
+    "Timestamp end": "12/11/2015 09:52:52",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 59,
+    "Timestamp start": "12/11/2015 09:48:19",
+    "Timestamp end": "12/11/2015 09:53:27",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 09:36:59",
+    "Timestamp end": "12/11/2015 09:53:52",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 59,
+    "Timestamp start": "12/11/2015 09:55:03",
+    "Timestamp end": "12/11/2015 09:55:33",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 09:52:09",
+    "Timestamp end": "12/11/2015 09:56:51",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(4) -"
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 09:56:46",
+    "Timestamp end": "12/11/2015 09:57:11",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 09:57:27",
+    "Timestamp end": "12/11/2015 09:58:02",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 09:53:14",
+    "Timestamp end": "12/11/2015 09:58:05",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 09:57:22",
+    "Timestamp end": "12/11/2015 09:59:03",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 65,
+    "Timestamp start": "12/11/2015 09:59:26",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 09:58:41",
+    "Timestamp end": "12/11/2015 09:59:49",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(2) -"
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 09:58:27",
+    "Timestamp end": "12/11/2015 09:59:49",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 10:00:28",
+    "Timestamp end": "12/11/2015 10:01:17",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 66,
+    "Timestamp start": "12/11/2015 10:01:36",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 48,
+    "Timestamp start": "12/11/2015 09:42:33",
+    "Timestamp end": "12/11/2015 10:02:11",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(1) -"
+  },
+  {
+    "ID": 65,
+    "Timestamp start": "12/11/2015 10:01:41",
+    "Timestamp end": "12/11/2015 10:02:32",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 10:00:09",
+    "Timestamp end": "12/11/2015 10:02:57",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(2) -"
+  },
+  {
+    "ID": 10,
+    "Timestamp start": "12/11/2015 10:03:09",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 48,
+    "Timestamp start": "12/11/2015 10:02:45",
+    "Timestamp end": "12/11/2015 10:03:12",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 10:03:17",
+    "Timestamp end": "12/11/2015 10:03:49",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 65,
+    "Timestamp start": "12/11/2015 10:02:44",
+    "Timestamp end": "12/11/2015 10:06:07",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 66,
+    "Timestamp start": "12/11/2015 10:05:47",
+    "Timestamp end": "12/11/2015 10:06:18",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 10:02:18",
+    "Timestamp end": "12/11/2015 10:07:29",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.MED(4) -"
+  },
+  {
+    "ID": 65,
+    "Timestamp start": "12/11/2015 10:07:43",
+    "Timestamp end": "12/11/2015 10:08:27",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 10:08:30",
+    "Timestamp end": "12/11/2015 10:08:57",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 10:04:20",
+    "Timestamp end": "12/11/2015 10:09:36",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.MED(3) -"
+  },
+  {
+    "ID": 72,
+    "Timestamp start": "12/11/2015 10:09:54",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 66,
+    "Timestamp start": "12/11/2015 10:06:41",
+    "Timestamp end": "12/11/2015 10:11:31",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 43,
+    "Timestamp start": "12/11/2015 09:37:40",
+    "Timestamp end": "12/11/2015 10:12:26",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(2) -"
+  },
+  {
+    "ID": 72,
+    "Timestamp start": "12/11/2015 10:12:09",
+    "Timestamp end": "12/11/2015 10:12:30",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 10:13:10",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 43,
+    "Timestamp start": "12/11/2015 10:13:10",
+    "Timestamp end": "12/11/2015 10:13:41",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 10:15:24",
+    "Timestamp end": "12/11/2015 10:16:22",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 72,
+    "Timestamp start": "12/11/2015 10:12:40",
+    "Timestamp end": "12/11/2015 10:16:22",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 80,
+    "Timestamp start": "12/11/2015 10:17:48",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 82,
+    "Timestamp start": "12/11/2015 10:18:10",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 72,
+    "Timestamp start": "12/11/2015 10:17:58",
+    "Timestamp end": "12/11/2015 10:18:40",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 10:16:33",
+    "Timestamp end": "12/11/2015 10:20:28",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 80,
+    "Timestamp start": "12/11/2015 10:20:02",
+    "Timestamp end": "12/11/2015 10:20:28",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 10:22:04",
+    "Timestamp end": "12/11/2015 10:22:34",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 82,
+    "Timestamp start": "12/11/2015 10:20:24",
+    "Timestamp end": "12/11/2015 10:25:12",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 80,
+    "Timestamp start": "12/11/2015 10:20:39",
+    "Timestamp end": "12/11/2015 10:25:31",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 80,
+    "Timestamp start": "12/11/2015 10:27:07",
+    "Timestamp end": "12/11/2015 10:27:24",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 39,
+    "Timestamp start": "12/11/2015 09:30:23",
+    "Timestamp end": "12/11/2015 10:27:41",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 82,
+    "Timestamp start": "12/11/2015 10:25:23",
+    "Timestamp end": "12/11/2015 10:28:01",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 89,
+    "Timestamp start": "12/11/2015 10:28:54",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 82,
+    "Timestamp start": "12/11/2015 10:29:37",
+    "Timestamp end": "12/11/2015 10:30:11",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 72,
+    "Timestamp start": "12/11/2015 10:18:58",
+    "Timestamp end": "12/11/2015 10:31:19",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 89,
+    "Timestamp start": "12/11/2015 10:31:08",
+    "Timestamp end": "12/11/2015 10:31:39",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 65,
+    "Timestamp start": "12/11/2015 10:08:51",
+    "Timestamp end": "12/11/2015 10:31:44",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(1) -"
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 10:10:00",
+    "Timestamp end": "12/11/2015 10:31:58",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 72,
+    "Timestamp start": "12/11/2015 10:32:46",
+    "Timestamp end": "12/11/2015 10:33:06",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 10:10:07",
+    "Timestamp end": "12/11/2015 10:35:25",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 10:36:44",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 89,
+    "Timestamp start": "12/11/2015 10:31:50",
+    "Timestamp end": "12/11/2015 10:37:01",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 10:22:57",
+    "Timestamp end": "12/11/2015 10:37:35",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(4) -"
+  },
+  {
+    "ID": 72,
+    "Timestamp start": "12/11/2015 10:33:12",
+    "Timestamp end": "12/11/2015 10:37:50",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(2) -"
+  },
+  {
+    "ID": 89,
+    "Timestamp start": "12/11/2015 10:38:37",
+    "Timestamp end": "12/11/2015 10:39:14",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 72,
+    "Timestamp start": "12/11/2015 10:39:53",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 10:38:59",
+    "Timestamp end": "12/11/2015 10:40:41",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 43,
+    "Timestamp start": "12/11/2015 10:14:30",
+    "Timestamp end": "12/11/2015 10:40:51",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 39,
+    "Timestamp start": "12/11/2015 10:28:11",
+    "Timestamp end": "12/11/2015 10:40:51",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 10:40:52",
+    "Timestamp end": "12/11/2015 10:43:05",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 59,
+    "Timestamp start": "12/11/2015 09:56:04",
+    "Timestamp end": "12/11/2015 10:43:32",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(2)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.IDE(1) -  Op3 : URO.MED(2) et URO.IDE(1) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 10:43:53",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 100,
+    "Timestamp start": "12/11/2015 10:44:05",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 59,
+    "Timestamp start": "12/11/2015 10:44:03",
+    "Timestamp end": "12/11/2015 10:44:31",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 43,
+    "Timestamp start": "12/11/2015 10:44:34",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 10:44:41",
+    "Timestamp end": "12/11/2015 10:45:11",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 104,
+    "Timestamp start": "12/11/2015 10:46:29",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 80,
+    "Timestamp start": "12/11/2015 10:27:41",
+    "Timestamp end": "12/11/2015 10:47:32",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(2) -"
+  },
+  {
+    "ID": 106,
+    "Timestamp start": "12/11/2015 10:47:48",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 80,
+    "Timestamp start": "12/11/2015 10:49:03",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 10:48:05",
+    "Timestamp end": "12/11/2015 10:50:40",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 100,
+    "Timestamp start": "12/11/2015 10:46:19",
+    "Timestamp end": "12/11/2015 10:50:42",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 89,
+    "Timestamp start": "12/11/2015 10:39:46",
+    "Timestamp end": "12/11/2015 10:51:24",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(1) -"
+  },
+  {
+    "ID": 112,
+    "Timestamp start": "12/11/2015 10:52:56",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 104,
+    "Timestamp start": "12/11/2015 10:48:43",
+    "Timestamp end": "12/11/2015 10:54:21",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 100,
+    "Timestamp start": "12/11/2015 10:50:53",
+    "Timestamp end": "12/11/2015 10:54:39",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 10:51:02",
+    "Timestamp end": "12/11/2015 10:55:22",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 106,
+    "Timestamp start": "12/11/2015 10:52:00",
+    "Timestamp end": "12/11/2015 10:55:29",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 100,
+    "Timestamp start": "12/11/2015 10:56:15",
+    "Timestamp end": "12/11/2015 10:56:36",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 104,
+    "Timestamp start": "12/11/2015 10:54:32",
+    "Timestamp end": "12/11/2015 10:58:07",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 10:35:56",
+    "Timestamp end": "12/11/2015 10:58:22",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 10:58:34",
+    "Timestamp end": "12/11/2015 10:59:00",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 59,
+    "Timestamp start": "12/11/2015 10:44:53",
+    "Timestamp end": "12/11/2015 10:59:06",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(2) -"
+  },
+  {
+    "ID": 106,
+    "Timestamp start": "12/11/2015 10:55:52",
+    "Timestamp end": "12/11/2015 10:59:23",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 58,
+    "Timestamp start": "12/11/2015 10:59:37",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 112,
+    "Timestamp start": "12/11/2015 10:55:11",
+    "Timestamp end": "12/11/2015 10:59:56",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 104,
+    "Timestamp start": "12/11/2015 10:59:43",
+    "Timestamp end": "12/11/2015 11:00:02",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 82,
+    "Timestamp start": "12/11/2015 10:30:42",
+    "Timestamp end": "12/11/2015 11:00:46",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 116,
+    "Timestamp start": "12/11/2015 11:01:38",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 10:45:29",
+    "Timestamp end": "12/11/2015 11:02:09",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.MED(4) - Op2 : URO.MED(4) -"
+  },
+  {
+    "ID": 82,
+    "Timestamp start": "12/11/2015 11:02:13",
+    "Timestamp end": "12/11/2015 11:02:43",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 39,
+    "Timestamp start": "12/11/2015 10:41:15",
+    "Timestamp end": "12/11/2015 11:03:57",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 10:33:00",
+    "Timestamp end": "12/11/2015 11:03:57",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 66,
+    "Timestamp start": "12/11/2015 10:14:43",
+    "Timestamp end": "12/11/2015 11:04:01",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 82,
+    "Timestamp start": "12/11/2015 11:02:48",
+    "Timestamp end": "12/11/2015 11:04:17",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(2) -"
+  },
+  {
+    "ID": 112,
+    "Timestamp start": "12/11/2015 11:00:07",
+    "Timestamp end": "12/11/2015 11:04:58",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 10:59:45",
+    "Timestamp end": "12/11/2015 11:05:20",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op1 : URO.MED(2) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 39,
+    "Timestamp start": "12/11/2015 11:05:49",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 65,
+    "Timestamp start": "12/11/2015 10:32:08",
+    "Timestamp end": "12/11/2015 11:06:20",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 82,
+    "Timestamp start": "12/11/2015 11:06:20",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 11:06:04",
+    "Timestamp end": "12/11/2015 11:06:43",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 11:08:02",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 123,
+    "Timestamp start": "12/11/2015 11:08:36",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 11:04:47",
+    "Timestamp end": "12/11/2015 11:09:25",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 59,
+    "Timestamp start": "12/11/2015 10:59:28",
+    "Timestamp end": "12/11/2015 11:09:25",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 11:07:23",
+    "Timestamp end": "12/11/2015 11:09:55",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(1) -"
+  },
+  {
+    "ID": 116,
+    "Timestamp start": "12/11/2015 11:05:50",
+    "Timestamp end": "12/11/2015 11:10:26",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 11:10:35",
+    "Timestamp end": "12/11/2015 11:11:24",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 100,
+    "Timestamp start": "12/11/2015 10:57:00",
+    "Timestamp end": "12/11/2015 11:12:20",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(1) -"
+  },
+  {
+    "ID": 53,
+    "Timestamp start": "12/11/2015 11:13:08",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 11:10:16",
+    "Timestamp end": "12/11/2015 11:14:00",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 100,
+    "Timestamp start": "12/11/2015 11:13:47",
+    "Timestamp end": "12/11/2015 11:14:05",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 116,
+    "Timestamp start": "12/11/2015 11:10:49",
+    "Timestamp end": "12/11/2015 11:15:16",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 123,
+    "Timestamp start": "12/11/2015 11:10:50",
+    "Timestamp end": "12/11/2015 11:15:16",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 100,
+    "Timestamp start": "12/11/2015 11:14:11",
+    "Timestamp end": "12/11/2015 11:15:33",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 100,
+    "Timestamp start": "12/11/2015 11:17:36",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 11:12:26",
+    "Timestamp end": "12/11/2015 11:18:03",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.MED(3) -"
+  },
+  {
+    "ID": 123,
+    "Timestamp start": "12/11/2015 11:15:27",
+    "Timestamp end": "12/11/2015 11:18:23",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 116,
+    "Timestamp start": "12/11/2015 11:18:28",
+    "Timestamp end": "12/11/2015 11:18:50",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 11:14:10",
+    "Timestamp end": "12/11/2015 11:19:10",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 123,
+    "Timestamp start": "12/11/2015 11:19:59",
+    "Timestamp end": "12/11/2015 11:20:58",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 11:20:46",
+    "Timestamp end": "12/11/2015 11:21:07",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 11:22:44",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 11:24:59",
+    "Timestamp end": "12/11/2015 11:25:55",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 65,
+    "Timestamp start": "12/11/2015 11:06:51",
+    "Timestamp end": "12/11/2015 11:27:18",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(2)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 104,
+    "Timestamp start": "12/11/2015 11:00:19",
+    "Timestamp end": "12/11/2015 11:27:23",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op1 : URO.MED(2) - Op2 : URO.MED(2) -"
+  },
+  {
+    "ID": 65,
+    "Timestamp start": "12/11/2015 11:28:13",
+    "Timestamp end": "12/11/2015 11:28:38",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 104,
+    "Timestamp start": "12/11/2015 11:28:50",
+    "Timestamp end": "12/11/2015 11:29:07",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 59,
+    "Timestamp start": "12/11/2015 11:09:50",
+    "Timestamp end": "12/11/2015 11:29:52",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(2) -"
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 11:26:07",
+    "Timestamp end": "12/11/2015 11:30:01",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 65,
+    "Timestamp start": "12/11/2015 11:28:43",
+    "Timestamp end": "12/11/2015 11:30:02",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 116,
+    "Timestamp start": "12/11/2015 11:19:35",
+    "Timestamp end": "12/11/2015 11:30:45",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 10:37:57",
+    "Timestamp end": "12/11/2015 11:31:17",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 59,
+    "Timestamp start": "12/11/2015 11:31:43",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 11:31:37",
+    "Timestamp end": "12/11/2015 11:31:59",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 65,
+    "Timestamp start": "12/11/2015 11:32:05",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 134,
+    "Timestamp start": "12/11/2015 11:32:17",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 104,
+    "Timestamp start": "12/11/2015 11:29:12",
+    "Timestamp end": "12/11/2015 11:33:42",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(2) -"
+  },
+  {
+    "ID": 116,
+    "Timestamp start": "12/11/2015 11:33:39",
+    "Timestamp end": "12/11/2015 11:33:58",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 104,
+    "Timestamp start": "12/11/2015 11:35:45",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 116,
+    "Timestamp start": "12/11/2015 11:34:09",
+    "Timestamp end": "12/11/2015 11:35:54",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 136,
+    "Timestamp start": "12/11/2015 11:36:59",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 134,
+    "Timestamp start": "12/11/2015 11:36:28",
+    "Timestamp end": "12/11/2015 11:38:37",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 48,
+    "Timestamp start": "12/11/2015 10:04:14",
+    "Timestamp end": "12/11/2015 11:39:35",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.IDE(1) -  Op3 : URO.MED(1) et URO.IDE(2) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 116,
+    "Timestamp start": "12/11/2015 11:40:00",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 11:21:37",
+    "Timestamp end": "12/11/2015 11:40:02",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(4) -"
+  },
+  {
+    "ID": 136,
+    "Timestamp start": "12/11/2015 11:39:14",
+    "Timestamp end": "12/11/2015 11:40:08",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 48,
+    "Timestamp start": "12/11/2015 11:40:38",
+    "Timestamp end": "12/11/2015 11:41:23",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 134,
+    "Timestamp start": "12/11/2015 11:39:00",
+    "Timestamp end": "12/11/2015 11:42:05",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 138,
+    "Timestamp start": "12/11/2015 11:42:52",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 66,
+    "Timestamp start": "12/11/2015 11:05:04",
+    "Timestamp end": "12/11/2015 11:43:02",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.IDE(1) -  Op3 : URO.MED(1) et URO.IDE(1) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 89,
+    "Timestamp start": "12/11/2015 10:51:55",
+    "Timestamp end": "12/11/2015 11:43:02",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 66,
+    "Timestamp start": "12/11/2015 11:44:04",
+    "Timestamp end": "12/11/2015 11:44:56",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 136,
+    "Timestamp start": "12/11/2015 11:40:19",
+    "Timestamp end": "12/11/2015 11:45:40",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 138,
+    "Timestamp start": "12/11/2015 11:45:07",
+    "Timestamp end": "12/11/2015 11:45:52",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 134,
+    "Timestamp start": "12/11/2015 11:45:17",
+    "Timestamp end": "12/11/2015 11:46:03",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 11:32:17",
+    "Timestamp end": "12/11/2015 11:46:56",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(2) -"
+  },
+  {
+    "ID": 136,
+    "Timestamp start": "12/11/2015 11:47:16",
+    "Timestamp end": "12/11/2015 11:47:56",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 138,
+    "Timestamp start": "12/11/2015 11:46:03",
+    "Timestamp end": "12/11/2015 11:49:39",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 134,
+    "Timestamp start": "12/11/2015 11:46:52",
+    "Timestamp end": "12/11/2015 11:52:19",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(2) -"
+  },
+  {
+    "ID": 134,
+    "Timestamp start": "12/11/2015 11:53:07",
+    "Timestamp end": "12/11/2015 11:54:03",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 66,
+    "Timestamp start": "12/11/2015 11:45:45",
+    "Timestamp end": "12/11/2015 11:54:17",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 144,
+    "Timestamp start": "12/11/2015 11:54:23",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 66,
+    "Timestamp start": "12/11/2015 11:54:45",
+    "Timestamp end": "12/11/2015 11:55:07",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 66,
+    "Timestamp start": "12/11/2015 11:55:18",
+    "Timestamp end": "12/11/2015 11:56:25",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 48,
+    "Timestamp start": "12/11/2015 11:42:07",
+    "Timestamp end": "12/11/2015 11:56:35",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op2 : URO.MED(1) -"
+  },
+  {
+    "ID": 134,
+    "Timestamp start": "12/11/2015 11:54:43",
+    "Timestamp end": "12/11/2015 11:56:55",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(2) -"
+  },
+  {
+    "ID": 144,
+    "Timestamp start": "12/11/2015 11:56:38",
+    "Timestamp end": "12/11/2015 11:57:12",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 134,
+    "Timestamp start": "12/11/2015 11:57:35",
+    "Timestamp end": "12/11/2015 11:58:12",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 48,
+    "Timestamp start": "12/11/2015 11:59:37",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 66,
+    "Timestamp start": "12/11/2015 12:00:31",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 89,
+    "Timestamp start": "12/11/2015 11:43:33",
+    "Timestamp end": "12/11/2015 12:00:40",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.IDE(2) -"
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 11:02:27",
+    "Timestamp end": "12/11/2015 12:00:48",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 89,
+    "Timestamp start": "12/11/2015 12:01:54",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 144,
+    "Timestamp start": "12/11/2015 11:57:23",
+    "Timestamp end": "12/11/2015 12:02:28",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 134,
+    "Timestamp start": "12/11/2015 11:58:46",
+    "Timestamp end": "12/11/2015 12:02:58",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op1 : URO.MED(2) -"
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 11:31:48",
+    "Timestamp end": "12/11/2015 12:03:11",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(2)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(4) et URO.IDE(1) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 12:03:42",
+    "Timestamp end": "12/11/2015 12:04:37",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 134,
+    "Timestamp start": "12/11/2015 12:06:00",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 106,
+    "Timestamp start": "12/11/2015 11:02:35",
+    "Timestamp end": "12/11/2015 12:06:09",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 123,
+    "Timestamp start": "12/11/2015 11:21:29",
+    "Timestamp end": "12/11/2015 12:06:43",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 123,
+    "Timestamp start": "12/11/2015 12:08:08",
+    "Timestamp end": "12/11/2015 12:08:38",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 123,
+    "Timestamp start": "12/11/2015 12:08:43",
+    "Timestamp end": "12/11/2015 12:10:23",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 123,
+    "Timestamp start": "12/11/2015 12:12:26",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 12:04:59",
+    "Timestamp end": "12/11/2015 12:21:12",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op2 : URO.MED(4) -"
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 12:21:34",
+    "Timestamp end": "12/11/2015 12:22:03",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 112,
+    "Timestamp start": "12/11/2015 11:06:34",
+    "Timestamp end": "12/11/2015 12:23:42",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 136,
+    "Timestamp start": "12/11/2015 11:48:28",
+    "Timestamp end": "12/11/2015 12:25:16",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 136,
+    "Timestamp start": "12/11/2015 12:26:44",
+    "Timestamp end": "12/11/2015 12:27:12",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 106,
+    "Timestamp start": "12/11/2015 12:07:12",
+    "Timestamp end": "12/11/2015 12:27:38",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.IDE(2) - Op2 : URO.IDE(2) -  Op3 : URO.MED(1) et URO.IDE(2) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 11:19:05",
+    "Timestamp end": "12/11/2015 12:27:38",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 151,
+    "Timestamp start": "12/11/2015 12:29:58",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 106,
+    "Timestamp start": "12/11/2015 12:30:07",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 136,
+    "Timestamp start": "12/11/2015 12:27:17",
+    "Timestamp end": "12/11/2015 12:31:15",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(2) -"
+  },
+  {
+    "ID": 136,
+    "Timestamp start": "12/11/2015 12:33:18",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 12:34:20",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 151,
+    "Timestamp start": "12/11/2015 12:34:10",
+    "Timestamp end": "12/11/2015 12:35:00",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 12:22:28",
+    "Timestamp end": "12/11/2015 12:35:20",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(2) -"
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 12:35:48",
+    "Timestamp end": "12/11/2015 12:36:15",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 12:01:19",
+    "Timestamp end": "12/11/2015 12:38:32",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(4) et URO.IDE(1) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 151,
+    "Timestamp start": "12/11/2015 12:35:22",
+    "Timestamp end": "12/11/2015 12:39:10",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 12:38:31",
+    "Timestamp end": "12/11/2015 12:39:24",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 12:39:03",
+    "Timestamp end": "12/11/2015 12:39:35",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 151,
+    "Timestamp start": "12/11/2015 12:42:22",
+    "Timestamp end": "12/11/2015 12:43:01",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 12:39:47",
+    "Timestamp end": "12/11/2015 12:44:19",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 12:47:30",
+    "Timestamp end": "12/11/2015 12:47:59",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 112,
+    "Timestamp start": "12/11/2015 12:24:13",
+    "Timestamp end": "12/11/2015 12:48:51",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(2)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(1) et URO.IDE(2) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 11:40:32",
+    "Timestamp end": "12/11/2015 12:48:51",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 112,
+    "Timestamp start": "12/11/2015 12:49:22",
+    "Timestamp end": "12/11/2015 12:50:00",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 12:40:05",
+    "Timestamp end": "12/11/2015 12:54:06",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 12:54:36",
+    "Timestamp end": "12/11/2015 12:55:29",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 12:48:47",
+    "Timestamp end": "12/11/2015 12:56:12",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 112,
+    "Timestamp start": "12/11/2015 12:50:25",
+    "Timestamp end": "12/11/2015 12:56:26",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(2) -"
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 12:57:00",
+    "Timestamp end": "12/11/2015 12:57:39",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 11:47:14",
+    "Timestamp end": "12/11/2015 12:58:22",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 12:36:21",
+    "Timestamp end": "12/11/2015 12:58:30",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(2) -"
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 12:58:18",
+    "Timestamp end": "12/11/2015 13:00:28",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(2) -"
+  },
+  {
+    "ID": 74,
+    "Timestamp start": "12/11/2015 13:00:33",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 13:01:07",
+    "Timestamp end": "12/11/2015 13:01:56",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 151,
+    "Timestamp start": "12/11/2015 12:43:37",
+    "Timestamp end": "12/11/2015 13:03:36",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(1) -"
+  },
+  {
+    "ID": 151,
+    "Timestamp start": "12/11/2015 13:06:38",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 112,
+    "Timestamp start": "12/11/2015 12:56:53",
+    "Timestamp end": "12/11/2015 13:08:05",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 13:02:40",
+    "Timestamp end": "12/11/2015 13:09:00",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op1 : URO.MED(3) -"
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 12:28:40",
+    "Timestamp end": "12/11/2015 13:09:13",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(3) et URO.IDE(2) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 138,
+    "Timestamp start": "12/11/2015 11:51:15",
+    "Timestamp end": "12/11/2015 13:09:13",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 99,
+    "Timestamp start": "12/11/2015 13:11:42",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 12:49:22",
+    "Timestamp end": "12/11/2015 13:14:20",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(2)",
+    "Staff": "Op1 : URO.IDE(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(3) et URO.IDE(2) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 13:14:51",
+    "Timestamp end": "12/11/2015 13:15:09",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 12:58:53",
+    "Timestamp end": "12/11/2015 13:26:38",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(1) et URO.IDE(2) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 13:27:09",
+    "Timestamp end": "12/11/2015 13:27:58",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 112,
+    "Timestamp start": "12/11/2015 13:08:10",
+    "Timestamp end": "12/11/2015 13:31:04",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 12:55:59",
+    "Timestamp end": "12/11/2015 13:32:45",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 112,
+    "Timestamp start": "12/11/2015 13:33:07",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 13:15:27",
+    "Timestamp end": "12/11/2015 13:33:42",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 13:34:11",
+    "Timestamp end": "12/11/2015 13:34:33",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 13:34:39",
+    "Timestamp end": "12/11/2015 13:36:03",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 138,
+    "Timestamp start": "12/11/2015 13:09:44",
+    "Timestamp end": "12/11/2015 13:37:19",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(1) et URO.IDE(1) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 94,
+    "Timestamp start": "12/11/2015 13:38:06",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 144,
+    "Timestamp start": "12/11/2015 12:04:04",
+    "Timestamp end": "12/11/2015 13:38:16",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 138,
+    "Timestamp start": "12/11/2015 13:37:50",
+    "Timestamp end": "12/11/2015 13:38:18",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 13:38:21",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 13:40:36",
+    "Timestamp end": "12/11/2015 13:41:02",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 13:28:20",
+    "Timestamp end": "12/11/2015 13:43:28",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op2 : URO.MED(1) -"
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 13:43:50",
+    "Timestamp end": "12/11/2015 13:44:08",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 13:41:13",
+    "Timestamp end": "12/11/2015 13:44:20",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 13:45:56",
+    "Timestamp end": "12/11/2015 13:46:12",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 13:09:44",
+    "Timestamp end": "12/11/2015 13:46:32",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 170,
+    "Timestamp start": "12/11/2015 13:47:10",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 170,
+    "Timestamp start": "12/11/2015 13:49:24",
+    "Timestamp end": "12/11/2015 13:49:48",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 13:46:43",
+    "Timestamp end": "12/11/2015 13:50:22",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(3) -"
+  },
+  {
+    "ID": 176,
+    "Timestamp start": "12/11/2015 13:50:57",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 13:50:53",
+    "Timestamp end": "12/11/2015 13:51:20",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 13:51:40",
+    "Timestamp end": "12/11/2015 13:53:38",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(1) -"
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 13:53:58",
+    "Timestamp end": "12/11/2015 13:54:15",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 170,
+    "Timestamp start": "12/11/2015 13:49:59",
+    "Timestamp end": "12/11/2015 13:54:18",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 181,
+    "Timestamp start": "12/11/2015 13:55:49",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 138,
+    "Timestamp start": "12/11/2015 13:38:49",
+    "Timestamp end": "12/11/2015 13:56:04",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(1) -"
+  },
+  {
+    "ID": 176,
+    "Timestamp start": "12/11/2015 13:53:12",
+    "Timestamp end": "12/11/2015 13:56:21",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 138,
+    "Timestamp start": "12/11/2015 13:57:31",
+    "Timestamp end": "12/11/2015 13:57:49",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 13:54:39",
+    "Timestamp end": "12/11/2015 13:58:52",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.MED(3) -"
+  },
+  {
+    "ID": 138,
+    "Timestamp start": "12/11/2015 13:57:54",
+    "Timestamp end": "12/11/2015 13:59:25",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 13:33:59",
+    "Timestamp end": "12/11/2015 14:00:30",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 176,
+    "Timestamp start": "12/11/2015 13:56:31",
+    "Timestamp end": "12/11/2015 14:00:42",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 181,
+    "Timestamp start": "12/11/2015 14:00:00",
+    "Timestamp end": "12/11/2015 14:00:46",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 138,
+    "Timestamp start": "12/11/2015 14:01:28",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 14:02:35",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 176,
+    "Timestamp start": "12/11/2015 14:02:18",
+    "Timestamp end": "12/11/2015 14:02:56",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 186,
+    "Timestamp start": "12/11/2015 14:03:56",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 14:04:49",
+    "Timestamp end": "12/11/2015 14:05:36",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 13:44:33",
+    "Timestamp end": "12/11/2015 14:06:20",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(2) -"
+  },
+  {
+    "ID": 181,
+    "Timestamp start": "12/11/2015 14:01:09",
+    "Timestamp end": "12/11/2015 14:06:26",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 127,
+    "Timestamp start": "12/11/2015 14:08:11",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 186,
+    "Timestamp start": "12/11/2015 14:06:11",
+    "Timestamp end": "12/11/2015 14:08:14",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 191,
+    "Timestamp start": "12/11/2015 14:08:47",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 14:05:47",
+    "Timestamp end": "12/11/2015 14:08:53",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 181,
+    "Timestamp start": "12/11/2015 14:09:38",
+    "Timestamp end": "12/11/2015 14:10:34",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 14:10:29",
+    "Timestamp end": "12/11/2015 14:11:13",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 186,
+    "Timestamp start": "12/11/2015 14:08:25",
+    "Timestamp end": "12/11/2015 14:11:42",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 186,
+    "Timestamp start": "12/11/2015 14:13:18",
+    "Timestamp end": "12/11/2015 14:13:56",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 191,
+    "Timestamp start": "12/11/2015 14:12:58",
+    "Timestamp end": "12/11/2015 14:16:29",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 14:11:30",
+    "Timestamp end": "12/11/2015 14:18:21",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 14:18:38",
+    "Timestamp end": "12/11/2015 14:19:12",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 191,
+    "Timestamp start": "12/11/2015 14:16:51",
+    "Timestamp end": "12/11/2015 14:20:57",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 14:01:01",
+    "Timestamp end": "12/11/2015 14:21:11",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 14:19:31",
+    "Timestamp end": "12/11/2015 14:21:30",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(1) -"
+  },
+  {
+    "ID": 144,
+    "Timestamp start": "12/11/2015 13:38:47",
+    "Timestamp end": "12/11/2015 14:21:56",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(2)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(2) -  Op3 : URO.MED(6) et URO.IDE(2) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 14:21:50",
+    "Timestamp end": "12/11/2015 14:22:14",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 14:22:06",
+    "Timestamp end": "12/11/2015 14:22:32",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 144,
+    "Timestamp start": "12/11/2015 14:22:27",
+    "Timestamp end": "12/11/2015 14:23:03",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 181,
+    "Timestamp start": "12/11/2015 14:11:18",
+    "Timestamp end": "12/11/2015 14:25:27",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(7) -"
+  },
+  {
+    "ID": 170,
+    "Timestamp start": "12/11/2015 13:55:54",
+    "Timestamp end": "12/11/2015 14:25:49",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 13:47:34",
+    "Timestamp end": "12/11/2015 14:26:38",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(6) et URO.IDE(2) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 13:59:16",
+    "Timestamp end": "12/11/2015 14:26:38",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 210,
+    "Timestamp start": "12/11/2015 14:28:35",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 14:28:29",
+    "Timestamp end": "12/11/2015 14:28:48",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 14:22:37",
+    "Timestamp end": "12/11/2015 14:28:58",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) - Op2 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 14:28:58",
+    "Timestamp end": "12/11/2015 14:30:46",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 122,
+    "Timestamp start": "12/11/2015 14:31:01",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 186,
+    "Timestamp start": "12/11/2015 14:14:18",
+    "Timestamp end": "12/11/2015 14:32:12",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 215,
+    "Timestamp start": "12/11/2015 14:32:48",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 210,
+    "Timestamp start": "12/11/2015 14:30:49",
+    "Timestamp end": "12/11/2015 14:33:50",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 153,
+    "Timestamp start": "12/11/2015 14:34:52",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 210,
+    "Timestamp start": "12/11/2015 14:34:01",
+    "Timestamp end": "12/11/2015 14:37:32",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 176,
+    "Timestamp start": "12/11/2015 14:03:14",
+    "Timestamp end": "12/11/2015 14:37:58",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 14:22:44",
+    "Timestamp end": "12/11/2015 14:38:09",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.MED(6) -"
+  },
+  {
+    "ID": 176,
+    "Timestamp start": "12/11/2015 14:39:25",
+    "Timestamp end": "12/11/2015 14:39:46",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 210,
+    "Timestamp start": "12/11/2015 14:39:08",
+    "Timestamp end": "12/11/2015 14:40:02",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 215,
+    "Timestamp start": "12/11/2015 14:35:03",
+    "Timestamp end": "12/11/2015 14:40:15",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 176,
+    "Timestamp start": "12/11/2015 14:39:51",
+    "Timestamp end": "12/11/2015 14:43:29",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 176,
+    "Timestamp start": "12/11/2015 14:45:32",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 215,
+    "Timestamp start": "12/11/2015 14:40:26",
+    "Timestamp end": "12/11/2015 14:46:08",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 226,
+    "Timestamp start": "12/11/2015 14:46:40",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 191,
+    "Timestamp start": "12/11/2015 14:24:09",
+    "Timestamp end": "12/11/2015 14:46:46",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 227,
+    "Timestamp start": "12/11/2015 14:46:50",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 226,
+    "Timestamp start": "12/11/2015 14:48:55",
+    "Timestamp end": "12/11/2015 14:50:07",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 14:52:04",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 226,
+    "Timestamp start": "12/11/2015 14:50:17",
+    "Timestamp end": "12/11/2015 14:54:44",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 227,
+    "Timestamp start": "12/11/2015 14:49:04",
+    "Timestamp end": "12/11/2015 14:55:29",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 226,
+    "Timestamp start": "12/11/2015 14:56:20",
+    "Timestamp end": "12/11/2015 14:56:49",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 144,
+    "Timestamp start": "12/11/2015 14:23:34",
+    "Timestamp end": "12/11/2015 14:57:08",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 144,
+    "Timestamp start": "12/11/2015 14:58:36",
+    "Timestamp end": "12/11/2015 14:58:56",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 210,
+    "Timestamp start": "12/11/2015 14:40:26",
+    "Timestamp end": "12/11/2015 14:59:08",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 14:54:19",
+    "Timestamp end": "12/11/2015 14:59:34",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 237,
+    "Timestamp start": "12/11/2015 15:00:17",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 144,
+    "Timestamp start": "12/11/2015 14:59:01",
+    "Timestamp end": "12/11/2015 15:00:27",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(2) -"
+  },
+  {
+    "ID": 210,
+    "Timestamp start": "12/11/2015 15:00:39",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 227,
+    "Timestamp start": "12/11/2015 14:55:40",
+    "Timestamp end": "12/11/2015 15:00:43",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 170,
+    "Timestamp start": "12/11/2015 14:26:21",
+    "Timestamp end": "12/11/2015 15:01:32",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(7) et URO.IDE(1) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 181,
+    "Timestamp start": "12/11/2015 14:26:11",
+    "Timestamp end": "12/11/2015 15:01:32",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 15:01:41",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 170,
+    "Timestamp start": "12/11/2015 15:02:03",
+    "Timestamp end": "12/11/2015 15:02:21",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 226,
+    "Timestamp start": "12/11/2015 14:57:06",
+    "Timestamp end": "12/11/2015 15:02:22",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 144,
+    "Timestamp start": "12/11/2015 15:02:30",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 227,
+    "Timestamp start": "12/11/2015 15:02:19",
+    "Timestamp end": "12/11/2015 15:02:45",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 14:59:45",
+    "Timestamp end": "12/11/2015 15:03:04",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 226,
+    "Timestamp start": "12/11/2015 15:02:39",
+    "Timestamp end": "12/11/2015 15:03:38",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 15:04:40",
+    "Timestamp end": "12/11/2015 15:05:04",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 226,
+    "Timestamp start": "12/11/2015 15:03:58",
+    "Timestamp end": "12/11/2015 15:05:18",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(1) -"
+  },
+  {
+    "ID": 226,
+    "Timestamp start": "12/11/2015 15:05:38",
+    "Timestamp end": "12/11/2015 15:05:56",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 242,
+    "Timestamp start": "12/11/2015 15:05:58",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 237,
+    "Timestamp start": "12/11/2015 15:04:28",
+    "Timestamp end": "12/11/2015 15:06:46",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 14:27:09",
+    "Timestamp end": "12/11/2015 15:07:07",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(7) et URO.IDE(1) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 15:05:52",
+    "Timestamp end": "12/11/2015 15:07:42",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 15:07:38",
+    "Timestamp end": "12/11/2015 15:08:32",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 15:05:26",
+    "Timestamp end": "12/11/2015 15:09:31",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(7) -"
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 15:09:53",
+    "Timestamp end": "12/11/2015 15:10:26",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 237,
+    "Timestamp start": "12/11/2015 15:07:09",
+    "Timestamp end": "12/11/2015 15:10:55",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 242,
+    "Timestamp start": "12/11/2015 15:08:13",
+    "Timestamp end": "12/11/2015 15:10:55",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 15:10:46",
+    "Timestamp end": "12/11/2015 15:12:43",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(2) -"
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 15:08:04",
+    "Timestamp end": "12/11/2015 15:12:58",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 15:13:03",
+    "Timestamp end": "12/11/2015 15:13:20",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 242,
+    "Timestamp start": "12/11/2015 15:11:06",
+    "Timestamp end": "12/11/2015 15:15:10",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 191,
+    "Timestamp start": "12/11/2015 14:47:48",
+    "Timestamp end": "12/11/2015 15:16:15",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(2)",
+    "Staff": "Op1 : URO.IDE(2) - Op2 : URO.IDE(2) -  Op3 : URO.MED(5) et URO.IDE(1) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 15:16:10",
+    "Timestamp end": "12/11/2015 15:16:25",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 191,
+    "Timestamp start": "12/11/2015 15:17:18",
+    "Timestamp end": "12/11/2015 15:18:10",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 253,
+    "Timestamp start": "12/11/2015 15:21:10",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 15:09:02",
+    "Timestamp end": "12/11/2015 15:21:17",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(7) -"
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 15:17:13",
+    "Timestamp end": "12/11/2015 15:21:18",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 15:22:07",
+    "Timestamp end": "12/11/2015 15:22:53",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 15:22:44",
+    "Timestamp end": "12/11/2015 15:23:02",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 253,
+    "Timestamp start": "12/11/2015 15:23:25",
+    "Timestamp end": "12/11/2015 15:24:27",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 15:23:07",
+    "Timestamp end": "12/11/2015 15:24:33",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 255,
+    "Timestamp start": "12/11/2015 15:25:26",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 15:23:33",
+    "Timestamp end": "12/11/2015 15:25:39",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(2) -"
+  },
+  {
+    "ID": 166,
+    "Timestamp start": "12/11/2015 15:26:36",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 15:26:19",
+    "Timestamp end": "12/11/2015 15:26:41",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 253,
+    "Timestamp start": "12/11/2015 15:24:38",
+    "Timestamp end": "12/11/2015 15:27:49",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(4)"
+  },
+  {
+    "ID": 255,
+    "Timestamp start": "12/11/2015 15:29:37",
+    "Timestamp end": "12/11/2015 15:29:57",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 253,
+    "Timestamp start": "12/11/2015 15:29:25",
+    "Timestamp end": "12/11/2015 15:30:18",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 186,
+    "Timestamp start": "12/11/2015 14:32:34",
+    "Timestamp end": "12/11/2015 15:30:32",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 15:13:52",
+    "Timestamp end": "12/11/2015 15:30:56",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.MED(7) -"
+  },
+  {
+    "ID": 227,
+    "Timestamp start": "12/11/2015 15:03:07",
+    "Timestamp end": "12/11/2015 15:31:03",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 227,
+    "Timestamp start": "12/11/2015 15:32:31",
+    "Timestamp end": "12/11/2015 15:32:58",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 227,
+    "Timestamp start": "12/11/2015 15:33:03",
+    "Timestamp end": "12/11/2015 15:34:39",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 226,
+    "Timestamp start": "12/11/2015 15:06:14",
+    "Timestamp end": "12/11/2015 15:35:18",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.MED(6) -"
+  },
+  {
+    "ID": 255,
+    "Timestamp start": "12/11/2015 15:30:20",
+    "Timestamp end": "12/11/2015 15:35:34",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 259,
+    "Timestamp start": "12/11/2015 15:36:01",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 227,
+    "Timestamp start": "12/11/2015 15:36:42",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 226,
+    "Timestamp start": "12/11/2015 15:36:49",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 170,
+    "Timestamp start": "12/11/2015 15:02:51",
+    "Timestamp end": "12/11/2015 15:37:48",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 237,
+    "Timestamp start": "12/11/2015 15:14:07",
+    "Timestamp end": "12/11/2015 15:37:48",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 255,
+    "Timestamp start": "12/11/2015 15:38:46",
+    "Timestamp end": "12/11/2015 15:39:14",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 191,
+    "Timestamp start": "12/11/2015 15:18:45",
+    "Timestamp end": "12/11/2015 15:39:21",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 170,
+    "Timestamp start": "12/11/2015 15:39:31",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 14:38:40",
+    "Timestamp end": "12/11/2015 15:39:43",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 262,
+    "Timestamp start": "12/11/2015 15:40:07",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 259,
+    "Timestamp start": "12/11/2015 15:40:12",
+    "Timestamp end": "12/11/2015 15:40:37",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 263,
+    "Timestamp start": "12/11/2015 15:42:42",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 262,
+    "Timestamp start": "12/11/2015 15:42:21",
+    "Timestamp end": "12/11/2015 15:43:16",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 15:27:26",
+    "Timestamp end": "12/11/2015 15:45:02",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op1 : URO.MED(5) -"
+  },
+  {
+    "ID": 259,
+    "Timestamp start": "12/11/2015 15:41:00",
+    "Timestamp end": "12/11/2015 15:45:04",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 263,
+    "Timestamp start": "12/11/2015 15:44:57",
+    "Timestamp end": "12/11/2015 15:45:48",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 181,
+    "Timestamp start": "12/11/2015 15:02:34",
+    "Timestamp end": "12/11/2015 15:45:58",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(2) -  Op3 : URO.MED(7) et URO.IDE(2) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 215,
+    "Timestamp start": "12/11/2015 14:47:44",
+    "Timestamp end": "12/11/2015 15:45:58",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 262,
+    "Timestamp start": "12/11/2015 15:43:26",
+    "Timestamp end": "12/11/2015 15:47:20",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 181,
+    "Timestamp start": "12/11/2015 15:48:27",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 259,
+    "Timestamp start": "12/11/2015 15:48:16",
+    "Timestamp end": "12/11/2015 15:49:04",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 262,
+    "Timestamp start": "12/11/2015 15:48:56",
+    "Timestamp end": "12/11/2015 15:49:37",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 263,
+    "Timestamp start": "12/11/2015 15:45:59",
+    "Timestamp end": "12/11/2015 15:50:36",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 272,
+    "Timestamp start": "12/11/2015 15:52:24",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 263,
+    "Timestamp start": "12/11/2015 15:52:12",
+    "Timestamp end": "12/11/2015 15:52:41",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 186,
+    "Timestamp start": "12/11/2015 15:31:03",
+    "Timestamp end": "12/11/2015 15:53:41",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.IDE(2) -"
+  },
+  {
+    "ID": 186,
+    "Timestamp start": "12/11/2015 15:54:36",
+    "Timestamp end": "12/11/2015 15:54:59",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 272,
+    "Timestamp start": "12/11/2015 15:54:38",
+    "Timestamp end": "12/11/2015 15:55:53",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 186,
+    "Timestamp start": "12/11/2015 15:55:04",
+    "Timestamp end": "12/11/2015 15:56:54",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 253,
+    "Timestamp start": "12/11/2015 15:30:49",
+    "Timestamp end": "12/11/2015 15:58:05",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 15:31:28",
+    "Timestamp end": "12/11/2015 15:58:53",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 186,
+    "Timestamp start": "12/11/2015 15:58:57",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 275,
+    "Timestamp start": "12/11/2015 15:59:29",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 253,
+    "Timestamp start": "12/11/2015 15:59:32",
+    "Timestamp end": "12/11/2015 15:59:55",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 272,
+    "Timestamp start": "12/11/2015 15:56:04",
+    "Timestamp end": "12/11/2015 16:00:43",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 253,
+    "Timestamp start": "12/11/2015 16:00:00",
+    "Timestamp end": "12/11/2015 16:01:31",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 237,
+    "Timestamp start": "12/11/2015 15:38:48",
+    "Timestamp end": "12/11/2015 16:02:36",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 242,
+    "Timestamp start": "12/11/2015 15:16:46",
+    "Timestamp end": "12/11/2015 16:02:36",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 272,
+    "Timestamp start": "12/11/2015 16:02:19",
+    "Timestamp end": "12/11/2015 16:03:17",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 253,
+    "Timestamp start": "12/11/2015 16:03:34",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 277,
+    "Timestamp start": "12/11/2015 16:04:04",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 275,
+    "Timestamp start": "12/11/2015 16:03:40",
+    "Timestamp end": "12/11/2015 16:04:19",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 255,
+    "Timestamp start": "12/11/2015 15:40:02",
+    "Timestamp end": "12/11/2015 16:04:47",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(7) -"
+  },
+  {
+    "ID": 237,
+    "Timestamp start": "12/11/2015 16:06:02",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 275,
+    "Timestamp start": "12/11/2015 16:04:42",
+    "Timestamp end": "12/11/2015 16:08:07",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(3)"
+  },
+  {
+    "ID": 277,
+    "Timestamp start": "12/11/2015 16:08:15",
+    "Timestamp end": "12/11/2015 16:09:05",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 16:10:51",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 275,
+    "Timestamp start": "12/11/2015 16:11:19",
+    "Timestamp end": "12/11/2015 16:11:57",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 277,
+    "Timestamp start": "12/11/2015 16:09:28",
+    "Timestamp end": "12/11/2015 16:13:08",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 280,
+    "Timestamp start": "12/11/2015 16:15:06",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 16:15:03",
+    "Timestamp end": "12/11/2015 16:15:34",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 277,
+    "Timestamp start": "12/11/2015 16:16:20",
+    "Timestamp end": "12/11/2015 16:16:57",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 262,
+    "Timestamp start": "12/11/2015 15:49:59",
+    "Timestamp end": "12/11/2015 16:17:27",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 280,
+    "Timestamp start": "12/11/2015 16:17:21",
+    "Timestamp end": "12/11/2015 16:17:57",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 262,
+    "Timestamp start": "12/11/2015 16:17:49",
+    "Timestamp end": "12/11/2015 16:18:13",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 16:15:56",
+    "Timestamp end": "12/11/2015 16:19:17",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 263,
+    "Timestamp start": "12/11/2015 15:52:59",
+    "Timestamp end": "12/11/2015 16:19:33",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(7) -"
+  },
+  {
+    "ID": 280,
+    "Timestamp start": "12/11/2015 16:18:08",
+    "Timestamp end": "12/11/2015 16:22:16",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 16:22:29",
+    "Timestamp end": "12/11/2015 16:23:01",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 242,
+    "Timestamp start": "12/11/2015 16:03:06",
+    "Timestamp end": "12/11/2015 16:25:16",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 255,
+    "Timestamp start": "12/11/2015 16:05:35",
+    "Timestamp end": "12/11/2015 16:25:16",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 262,
+    "Timestamp start": "12/11/2015 16:18:38",
+    "Timestamp end": "12/11/2015 16:25:30",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(2) -"
+  },
+  {
+    "ID": 262,
+    "Timestamp start": "12/11/2015 16:25:58",
+    "Timestamp end": "12/11/2015 16:26:14",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 242,
+    "Timestamp start": "12/11/2015 16:26:59",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 262,
+    "Timestamp start": "12/11/2015 16:26:20",
+    "Timestamp end": "12/11/2015 16:27:44",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 215,
+    "Timestamp start": "12/11/2015 15:46:30",
+    "Timestamp end": "12/11/2015 16:28:34",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(2) -  Op3 : URO.MED(5) et URO.IDE(1) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 262,
+    "Timestamp start": "12/11/2015 16:29:47",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 215,
+    "Timestamp start": "12/11/2015 16:29:05",
+    "Timestamp end": "12/11/2015 16:29:49",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 285,
+    "Timestamp start": "12/11/2015 16:32:36",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 285,
+    "Timestamp start": "12/11/2015 16:34:50",
+    "Timestamp end": "12/11/2015 16:35:19",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 286,
+    "Timestamp start": "12/11/2015 16:35:28",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 287,
+    "Timestamp start": "12/11/2015 16:37:10",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 259,
+    "Timestamp start": "12/11/2015 15:50:07",
+    "Timestamp end": "12/11/2015 16:38:36",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 285,
+    "Timestamp start": "12/11/2015 16:35:31",
+    "Timestamp end": "12/11/2015 16:39:10",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 275,
+    "Timestamp start": "12/11/2015 16:12:41",
+    "Timestamp end": "12/11/2015 16:39:17",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 287,
+    "Timestamp start": "12/11/2015 16:39:24",
+    "Timestamp end": "12/11/2015 16:39:50",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 286,
+    "Timestamp start": "12/11/2015 16:39:40",
+    "Timestamp end": "12/11/2015 16:40:02",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 285,
+    "Timestamp start": "12/11/2015 16:40:46",
+    "Timestamp end": "12/11/2015 16:41:19",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 287,
+    "Timestamp start": "12/11/2015 16:40:01",
+    "Timestamp end": "12/11/2015 16:42:31",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 286,
+    "Timestamp start": "12/11/2015 16:40:23",
+    "Timestamp end": "12/11/2015 16:43:55",
+    "Category": "Bureau ACCUEIL PRIO",
+    "Activity": "ACCUEIL.Bureau_AccueilPRIO(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 272,
+    "Timestamp start": "12/11/2015 16:03:34",
+    "Timestamp end": "12/11/2015 16:44:02",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(7) -"
+  },
+  {
+    "ID": 191,
+    "Timestamp start": "12/11/2015 15:39:56",
+    "Timestamp end": "12/11/2015 16:44:06",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 287,
+    "Timestamp start": "12/11/2015 16:44:07",
+    "Timestamp end": "12/11/2015 16:45:02",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 272,
+    "Timestamp start": "12/11/2015 16:45:29",
+    "Timestamp end": "12/11/2015 16:45:58",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 272,
+    "Timestamp start": "12/11/2015 16:46:04",
+    "Timestamp end": "12/11/2015 16:47:48",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 286,
+    "Timestamp start": "12/11/2015 16:47:07",
+    "Timestamp end": "12/11/2015 16:48:04",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 272,
+    "Timestamp start": "12/11/2015 16:49:51",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 15:40:14",
+    "Timestamp end": "12/11/2015 16:52:32",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(2)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.IDE(1) -  Op3 : URO.MED(6) et URO.IDE(2) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 277,
+    "Timestamp start": "12/11/2015 16:17:58",
+    "Timestamp end": "12/11/2015 16:56:57",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 15:45:47",
+    "Timestamp end": "12/11/2015 16:57:31",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 16:23:49",
+    "Timestamp end": "12/11/2015 16:58:01",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 191,
+    "Timestamp start": "12/11/2015 16:45:08",
+    "Timestamp end": "12/11/2015 16:59:10",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 191,
+    "Timestamp start": "12/11/2015 17:01:38",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 263,
+    "Timestamp start": "12/11/2015 16:19:52",
+    "Timestamp end": "12/11/2015 17:03:13",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 17:03:41",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 17:05:55",
+    "Timestamp end": "12/11/2015 17:06:52",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 215,
+    "Timestamp start": "12/11/2015 16:30:11",
+    "Timestamp end": "12/11/2015 17:07:41",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 15:59:25",
+    "Timestamp end": "12/11/2015 17:08:20",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.IDE(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(6) et URO.IDE(2) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 215,
+    "Timestamp start": "12/11/2015 17:09:08",
+    "Timestamp end": "12/11/2015 17:09:29",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 255,
+    "Timestamp start": "12/11/2015 16:26:16",
+    "Timestamp end": "12/11/2015 17:09:30",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 280,
+    "Timestamp start": "12/11/2015 16:23:52",
+    "Timestamp end": "12/11/2015 17:09:30",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 17:08:51",
+    "Timestamp end": "12/11/2015 17:09:34",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 215,
+    "Timestamp start": "12/11/2015 17:09:34",
+    "Timestamp end": "12/11/2015 17:11:30",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 17:07:03",
+    "Timestamp end": "12/11/2015 17:11:34",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(2)"
+  },
+  {
+    "ID": 285,
+    "Timestamp start": "12/11/2015 16:41:37",
+    "Timestamp end": "12/11/2015 17:12:34",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 255,
+    "Timestamp start": "12/11/2015 17:12:22",
+    "Timestamp end": "12/11/2015 17:12:45",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 17:13:10",
+    "Timestamp end": "12/11/2015 17:13:31",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 215,
+    "Timestamp start": "12/11/2015 17:13:33",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 285,
+    "Timestamp start": "12/11/2015 17:14:05",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 255,
+    "Timestamp start": "12/11/2015 17:12:56",
+    "Timestamp end": "12/11/2015 17:14:12",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 296,
+    "Timestamp start": "12/11/2015 17:16:06",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 255,
+    "Timestamp start": "12/11/2015 17:18:18",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 296,
+    "Timestamp start": "12/11/2015 17:18:21",
+    "Timestamp end": "12/11/2015 17:19:20",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 296,
+    "Timestamp start": "12/11/2015 17:19:31",
+    "Timestamp end": "12/11/2015 17:23:27",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(2)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 275,
+    "Timestamp start": "12/11/2015 16:40:02",
+    "Timestamp end": "12/11/2015 17:27:17",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 17:33:23",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 17:35:38",
+    "Timestamp end": "12/11/2015 17:36:35",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 286,
+    "Timestamp start": "12/11/2015 16:48:49",
+    "Timestamp end": "12/11/2015 17:37:05",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 17:36:46",
+    "Timestamp end": "12/11/2015 17:39:36",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(3)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 286,
+    "Timestamp start": "12/11/2015 17:40:07",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 17:41:12",
+    "Timestamp end": "12/11/2015 17:41:51",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 280,
+    "Timestamp start": "12/11/2015 17:10:00",
+    "Timestamp end": "12/11/2015 17:42:59",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 259,
+    "Timestamp start": "12/11/2015 16:39:39",
+    "Timestamp end": "12/11/2015 17:42:59",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 275,
+    "Timestamp start": "12/11/2015 17:28:19",
+    "Timestamp end": "12/11/2015 17:43:49",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 280,
+    "Timestamp start": "12/11/2015 17:44:24",
+    "Timestamp end": "12/11/2015 17:44:50",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 275,
+    "Timestamp start": "12/11/2015 17:45:40",
+    "Timestamp end": "12/11/2015 17:45:56",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 280,
+    "Timestamp start": "12/11/2015 17:44:56",
+    "Timestamp end": "12/11/2015 17:46:25",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 17:09:51",
+    "Timestamp end": "12/11/2015 17:47:08",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 275,
+    "Timestamp start": "12/11/2015 17:46:07",
+    "Timestamp end": "12/11/2015 17:47:28",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(2) -"
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 16:53:03",
+    "Timestamp end": "12/11/2015 17:48:12",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 280,
+    "Timestamp start": "12/11/2015 17:48:28",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 298,
+    "Timestamp start": "12/11/2015 17:48:53",
+    "Timestamp end": "",
+    "Category": "Entrée des Consultations",
+    "Activity": "Entrée des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 17:48:35",
+    "Timestamp end": "12/11/2015 17:48:55",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 298,
+    "Timestamp start": "12/11/2015 17:51:07",
+    "Timestamp end": "12/11/2015 17:51:25",
+    "Category": "Salle d'attente ACCUEIL",
+    "Activity": "ACCUEIL.S_Attente_Accueil(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 275,
+    "Timestamp start": "12/11/2015 17:51:34",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 17:14:01",
+    "Timestamp end": "12/11/2015 17:51:57",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 17:52:27",
+    "Timestamp end": "12/11/2015 17:53:12",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 17:53:31",
+    "Timestamp end": "12/11/2015 17:55:14",
+    "Category": "Débitmétrie",
+    "Activity": "URO.Salle_Débitmétrie(1)",
+    "Staff": "Op1 : URO.AS(1) -"
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 17:55:34",
+    "Timestamp end": "12/11/2015 17:55:59",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 298,
+    "Timestamp start": "12/11/2015 17:51:36",
+    "Timestamp end": "12/11/2015 17:56:10",
+    "Category": "Bureau ACCUEIL",
+    "Activity": "ACCUEIL.Bureau_Accueil(1)",
+    "Staff": "ACCUEIL.Agent_Acc_1(1)"
+  },
+  {
+    "ID": 298,
+    "Timestamp start": "12/11/2015 17:57:46",
+    "Timestamp end": "12/11/2015 17:58:02",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 287,
+    "Timestamp start": "12/11/2015 16:45:33",
+    "Timestamp end": "12/11/2015 17:59:12",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 17:48:43",
+    "Timestamp end": "12/11/2015 17:59:46",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.IDE(1) -"
+  },
+  {
+    "ID": 287,
+    "Timestamp start": "12/11/2015 18:00:43",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 17:49:00",
+    "Timestamp end": "12/11/2015 18:04:44",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) - Op2 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 277,
+    "Timestamp start": "12/11/2015 16:57:58",
+    "Timestamp end": "12/11/2015 18:05:33",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 263,
+    "Timestamp start": "12/11/2015 17:03:45",
+    "Timestamp end": "12/11/2015 18:06:45",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(2) -  Op3 : URO.MED(6) et URO.IDE(2) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 16:58:50",
+    "Timestamp end": "12/11/2015 18:06:45",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 232,
+    "Timestamp start": "12/11/2015 18:06:47",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 17:42:15",
+    "Timestamp end": "12/11/2015 18:10:04",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(3)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 298,
+    "Timestamp start": "12/11/2015 17:58:20",
+    "Timestamp end": "12/11/2015 18:11:13",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(6)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 298,
+    "Timestamp start": "12/11/2015 18:11:31",
+    "Timestamp end": "12/11/2015 18:11:53",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 17:56:21",
+    "Timestamp end": "12/11/2015 18:15:46",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(7)",
+    "Staff": "Op1 : URO.MED(6) -"
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 18:17:14",
+    "Timestamp end": "12/11/2015 18:17:36",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 259,
+    "Timestamp start": "12/11/2015 17:43:59",
+    "Timestamp end": "12/11/2015 18:28:28",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 296,
+    "Timestamp start": "12/11/2015 17:25:03",
+    "Timestamp end": "12/11/2015 18:28:28",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 18:17:41",
+    "Timestamp end": "12/11/2015 18:29:28",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) - Op2 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 298,
+    "Timestamp start": "12/11/2015 18:12:18",
+    "Timestamp end": "12/11/2015 18:29:30",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(2) -"
+  },
+  {
+    "ID": 298,
+    "Timestamp start": "12/11/2015 18:29:58",
+    "Timestamp end": "12/11/2015 18:30:27",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 293,
+    "Timestamp start": "12/11/2015 18:31:31",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 259,
+    "Timestamp start": "12/11/2015 18:31:19",
+    "Timestamp end": "12/11/2015 18:31:35",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 16:58:33",
+    "Timestamp end": "12/11/2015 18:34:26",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(2)",
+    "Staff": "Op1 : URO.AS(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(5) et URO.IDE(1) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 18:35:28",
+    "Timestamp end": "12/11/2015 18:36:06",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 298,
+    "Timestamp start": "12/11/2015 18:30:33",
+    "Timestamp end": "12/11/2015 18:36:32",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) - Op2 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 259,
+    "Timestamp start": "12/11/2015 18:31:46",
+    "Timestamp end": "12/11/2015 18:36:35",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(2) -"
+  },
+  {
+    "ID": 277,
+    "Timestamp start": "12/11/2015 18:06:35",
+    "Timestamp end": "12/11/2015 18:36:45",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.IDE(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(5) et URO.IDE(1) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 277,
+    "Timestamp start": "12/11/2015 18:37:48",
+    "Timestamp end": "12/11/2015 18:38:05",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 298,
+    "Timestamp start": "12/11/2015 18:38:35",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 18:07:47",
+    "Timestamp end": "12/11/2015 18:39:12",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.IDE(2) - Op2 : URO.IDE(2) -  Op3 : URO.MED(6) et URO.IDE(1) - Op4 : URO.IDE(2) -"
+  },
+  {
+    "ID": 259,
+    "Timestamp start": "12/11/2015 18:40:41",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 18:40:14",
+    "Timestamp end": "12/11/2015 18:41:02",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 18:36:51",
+    "Timestamp end": "12/11/2015 18:50:01",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(4)",
+    "Staff": "Op1 : URO.AS(2) - Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 18:10:28",
+    "Timestamp end": "12/11/2015 18:56:44",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 18:42:02",
+    "Timestamp end": "12/11/2015 18:57:21",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(2)",
+    "Staff": "Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 18:50:46",
+    "Timestamp end": "12/11/2015 18:57:41",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 18:58:22",
+    "Timestamp end": "12/11/2015 18:59:13",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 296,
+    "Timestamp start": "12/11/2015 18:28:58",
+    "Timestamp end": "12/11/2015 19:00:13",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 18:00:17",
+    "Timestamp end": "12/11/2015 19:00:13",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 296,
+    "Timestamp start": "12/11/2015 19:01:56",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 18:58:43",
+    "Timestamp end": "12/11/2015 19:07:07",
+    "Category": "Salle Exam pour Acte IDE",
+    "Activity": "URO.Salle_Examen(1)",
+    "Staff": "Op1 : URO.IDE(2) -"
+  },
+  {
+    "ID": 277,
+    "Timestamp start": "12/11/2015 18:38:39",
+    "Timestamp end": "12/11/2015 19:08:25",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(5)",
+    "Staff": "Op2 : URO.MED(5) -"
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 19:08:58",
+    "Timestamp end": "12/11/2015 19:09:13",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 19:00:02",
+    "Timestamp end": "12/11/2015 19:11:25",
+    "Category": "Programmation Paraméd.",
+    "Activity": "URO.Bureau_IDE(1)",
+    "Staff": "Op1 : URO.IDE(2) -"
+  },
+  {
+    "ID": 277,
+    "Timestamp start": "12/11/2015 19:11:27",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 19:11:53",
+    "Timestamp end": "12/11/2015 19:12:22",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 19:12:33",
+    "Timestamp end": "12/11/2015 19:14:02",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(2) -"
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 19:09:24",
+    "Timestamp end": "12/11/2015 19:14:10",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(2)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) - Op2 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 279,
+    "Timestamp start": "12/11/2015 19:18:08",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 239,
+    "Timestamp start": "12/11/2015 19:18:16",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 18:57:16",
+    "Timestamp end": "12/11/2015 19:21:29",
+    "Category": "Salle Exam parcours URO",
+    "Activity": "URO.Salle_Examen(3)",
+    "Staff": "Op1 : URO.IDE(1) - Op2 : URO.IDE(1) -  Op3 : URO.MED(6) et URO.IDE(1) - Op4 : URO.IDE(1) -"
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 19:22:01",
+    "Timestamp end": "12/11/2015 19:22:28",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 19:23:00",
+    "Timestamp end": "12/11/2015 19:34:29",
+    "Category": "Box Consultations",
+    "Activity": "URO.Box_Consult(1)",
+    "Staff": "Op2 : URO.MED(6) -"
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 19:00:44",
+    "Timestamp end": "12/11/2015 19:46:51",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 263,
+    "Timestamp start": "12/11/2015 18:07:16",
+    "Timestamp end": "12/11/2015 19:46:51",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 19:48:16",
+    "Timestamp end": "12/11/2015 19:48:37",
+    "Category": "File d'attente SORTIE URO",
+    "Activity": "SORTIE_URO.File_Attente(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 19:48:42",
+    "Timestamp end": "12/11/2015 19:54:46",
+    "Category": "Bureau de Sortie URO",
+    "Activity": "SORTIE_URO.Bureau_Sortie(1)",
+    "Staff": "Op1 : SORTIE_URO.Agent_Sortie(1) - Op2 : SORTIE_URO.Agent_Sortie(1) -"
+  },
+  {
+    "ID": 185,
+    "Timestamp start": "12/11/2015 19:56:49",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 263,
+    "Timestamp start": "12/11/2015 19:47:21",
+    "Timestamp end": "12/11/2015 20:36:13",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 19:35:00",
+    "Timestamp end": "12/11/2015 20:36:13",
+    "Category": "Salle d'attente 5",
+    "Activity": "URO.S_Attente_5(1)",
+    "Staff": ""
+  },
+  {
+    "ID": 263,
+    "Timestamp start": "12/11/2015 20:37:56",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 20:36:44",
+    "Timestamp end": "12/11/2015 21:22:38",
+    "Category": "Consultation Annonce après parcours URO",
+    "Activity": "URO.Bureau_Annonce(1)",
+    "Staff": "Op1 : URO.IDE_Annonce(1) -"
+  },
+  {
+    "ID": 297,
+    "Timestamp start": "12/11/2015 21:24:20",
+    "Timestamp end": "",
+    "Category": "Sortie des Consultations",
+    "Activity": "Sortie des Consultations",
+    "Staff": ""
+  }
+]

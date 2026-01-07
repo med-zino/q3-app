@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patient Path Graph (Test de recrutement stage de fin d'études)</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="panel">
+        <h1>Patient Path Graph (Test de recrutement stage de fin d'études)</h1>
+
+        <div class="controls">
+          <label>
+            Mode
+            <select id="mode">
+              <option value="q3" selected>Question 3 — Graphe activités</option>
+              <option value="q4">Question 4 — Graphe + salles (overlay)</option>
+              <option value="q5">Question 5 — Chemin & distance (Entry → Exit)</option>
+            </select>
+          </label>
+
+          <label>
+            Patient ID
+            <input id="patientId" type="number" value="185" />
+          </label>
+
+          <label>
+            Scale calibration (Q5)
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+              <input id="refMeters" type="number" step="0.01" placeholder="Reference meters (e.g. 3.5)" />
+              <input id="refPixels" type="number" step="1" placeholder="Same length in pixels (from PDF)" />
+            </div>
+          </label>
+
+          <label>
+            Upload more data (JSON)
+            <input id="fileInput" type="file" accept="application/json,.json" />
+          </label>
+
+          <button id="loadBtn" type="button">Render</button>
+
+          <div class="hint">
+            The app auto-loads <code>/csvjson.json</code> on startup. If you upload a JSON file with the right format, it replaces the dataset.
+          </div>
+        </div>
+
+        <div id="status" class="status"></div>
+
+        <div id="nodeDetails" class="status" data-type="info"></div>
+      </div>
+
+      <div class="canvas">
+        <div class="canvasHeader">
+          <div id="q5Info" class="status" data-type="info" style="margin: 0;"></div>
+          <div id="q5Controls" style="display:none; gap: 8px; align-items: center;">
+            <button id="q5Reset" type="button">Reset</button>
+            <button id="q5Prev" type="button">Prev</button>
+            <button id="q5Next" type="button">Next</button>
+          </div>
+        </div>
+        <svg id="graph" width="1100" height="700" aria-label="Graph"></svg>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
